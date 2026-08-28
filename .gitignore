@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# venvs
+.venv/
+venv/
+
+# large raw data — too big for git, not needed by reviewers
+ogai-bench/*.csv
